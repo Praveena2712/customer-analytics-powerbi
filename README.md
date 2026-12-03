@@ -113,7 +113,7 @@ Published to **Power BI Service** (My workspace).
 ## Files
 
 ```
-├── Customer_Analytics.pbix
+├── Customer_Analytics.pbit 
 ├── README.md
 └── Customer_Analytics_Screenshots/   (6 report screenshots)
 ```
